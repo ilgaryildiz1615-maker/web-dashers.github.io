@@ -1,5 +1,5 @@
 window.ApiWrapper = class ApiWrapper {
-	static proxyurl = "https://proxy.corsfix.com/?"
+	static proxyurl = "https://web-dashersgithubio-vercel-theta.vercel.app"
 	static setProxy(string) {
 		this.proxyurl = string
 	}
